@@ -99,4 +99,6 @@ Result of 10 and 5: 15
 ## 🛡️ Copyright
 
 Bản quyền thuộc **BiOneIsDaBest**
-📌 Nếu mượn sử dụng hoặc chỉnh sửa, vui lòng **ghi rõ nguồn** hoặc liên hệ qua Discord: 👉 [BiOneIsDaBest](https://discord.com/users/1146990393167200276)
+📌 Nếu mượn sử dụng hoặc chỉnh sửa, vui lòng **ghi rõ nguồn** hoặc liên hệ qua 
+Discord: 👉 [BiOneIsDaBest](https://discord.com/users/1146990393167200276)
+Linkedin: 👉 [BiOneIsDaBest](https://www.linkedin.com/in/tung-anh-bao-nguyen-73409b394/)
